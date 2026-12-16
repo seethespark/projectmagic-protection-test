@@ -1,0 +1,30 @@
+# Read by Project Magic (https://www.projectmagic.work). Every key is optional; the defaults
+# are shown commented out.
+#
+# Documentation:
+#   Settings, every key:      https://github.com/seethespark/projectmagic/blob/main/spec.md (section 4)
+#   Backlog and branch rules: https://github.com/seethespark/projectmagic/blob/main/specs/conventions.md
+#   Agents: the rules above are also in AGENTS.md and CLAUDE.md, under "Project Magic".
+#
+# name: projectmagic-protection-test
+# backlog: backlog.md
+# progress: PROGRESS.md
+# bugs: bugs.md
+# bug_prefix: BUG
+# epics: epics.md
+# docs:
+#   - README.md
+#   - spec.md
+#   - strategy.md
+#   - specs/**/*.md
+#   - docs/**/*.md
+# main: main
+# active_branch_days: 30
+# stall_hours: 24
+# auto_merge: true
+# batch_edits: true
+# inference: true
+
+# The prefix suggested for a new item, such as PM12. Change it, or remove the line to take
+# the prefix from the ids already in the backlog.
+new_id_prefix: PPT
